@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cek Password</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <form id="pwForm" class="card" novalidate>
+      <h1 class="sr-only">Form Cek Password</h1>
+
+      <label for="password" class="label">Password</label>
+      <div class="input-wrap">
+        <input
+          id="password"
+          name="password"
+          type="password"
+          placeholder="Masukkan password"
+          aria-describedby="pwHelp"
+          autocomplete="new-password"
+          required
+        />
+        <button type="button" id="toggleBtn" aria-label="Tampilkan password">👁️</button>
+      </div>
+
+      <div id="criteria" class="criteria" aria-live="polite">
+        <div class="item" id="len">
+          <span class="dot">●</span>
+          <span class="text">Minimal 8 karakter</span>
+        </div>
+        <div class="item" id="special">
+          <span class="dot">●</span>
+          <span class="text">Memiliki 1 karakter khusus (contoh: !@#$%)</span>
+        </div>
+        <div class="item" id="upper">
+          <span class="dot">●</span>
+          <span class="text">Memiliki 1 huruf kapital (A-Z)</span>
+        </div>
+        <div class="item" id="number">
+          <span class="dot">●</span>
+          <span class="text">Memiliki 1 angka (0-9)</span>
+        </div>
+      </div>
+
+      
+
+      <button id="submitBtn" type="submit" disabled>Kirim</button>
+    </form>
+
+    <div id="toast" class="toast" role="status" aria-live="assertive" hidden>
+      Password valid — sukses!
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Tugas Keamanan Sistem Informasi | Dibuat oleh <strong>Erlangga Aditya_Ivan Apta_Nugroho bagus</strong></p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
